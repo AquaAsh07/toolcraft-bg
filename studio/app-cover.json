@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "title": "Chromaflow",
+  "asset": "public/toolcraft/cover.png",
+  "generation": {
+    "kind": "app-composition",
+    "source": "src/app/app-composition.tsx",
+    "state": "app-cover-state.json",
+    "description": "Actual app result rendered by the product's WebGL scene path at the recorded settings; 16:9 output capture at loop phase 0.18, no editor UI. Captured from the Plasma Silk preset, 1920x1080."
+  }
+}
